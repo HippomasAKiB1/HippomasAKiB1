@@ -77,8 +77,7 @@ Backend-focused full-stack engineer with an AI/ML research background. I build p
       <br /><br />
       <b>Contact</b><br />
       <a href="mailto:akibhasankp1245@gmail.com">akibhasankp1245@gmail.com</a><br />
-      <a href="mailto:mail@akibhasan.me">mail@akibhasan.me</a><br />
-      <a href="https://akibhasan.me">akibhasan.me</a> · <a href="https://portfolio.akibhasan.me">portfolio.akibhasan.me</a>
+      <a href="https://chatwithakib.vercel.app">chatwithakib.vercel.app</a> · <a href="https://portfolio-akib.vercel.app">portfolio-akib.vercel.app</a>
       <br /><br />
       <b>Languages</b><br />
       English (Advanced)<br />
@@ -422,7 +421,6 @@ Backend-focused full-stack engineer with an AI/ML research background. I build p
         <code>Python · NumPy · Pandas · Scikit-learn · LIME · SHAP · FastAPI</code>
       </td>
       <td width="30%" align="center">
-        <a href="https://akibhasan.me/banglasus/"><img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
       </td>
     </tr>
   </table>
@@ -441,8 +439,7 @@ Backend-focused full-stack engineer with an AI/ML research background. I build p
         <code>Python · Pandas · NumPy · Scikit-learn · PyTorch · FastAPI · JavaScript</code>
       </td>
       <td width="30%" align="center">
-        <a href="https://github.com/HippomasAKiB1/language-detector"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a><br />
-        <a href="https://akibhasan.me/lang-dtor/"><img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+        <a href="https://github.com/HippomasAKiB1/language-detector"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
       </td>
     </tr>
   </table>
@@ -628,8 +625,8 @@ Backend-focused full-stack engineer with an AI/ML research background. I build p
 <h2 align="center">CONNECT</h2>
 
 <p align="center">
-  <a href="https://akibhasan.me">
-    <img src="https://img.shields.io/badge/Portfolio-akibhasan.me-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  <a href="https://portfolio-akib.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Site-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/akib-hasan-pyil/">
     <img src="https://img.shields.io/badge/LinkedIn-akib_hasan_pyil-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -637,8 +634,8 @@ Backend-focused full-stack engineer with an AI/ML research background. I build p
   <a href="https://github.com/HippomasAKiB1">
     <img src="https://img.shields.io/badge/GitHub-HippomasAKiB1-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="mailto:mail@akibhasan.me">
-    <img src="https://img.shields.io/badge/Email-mail@akibhasan.me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:akibhasankp1245@gmail.com">
+    <img src="https://img.shields.io/badge/Email-akibhasankp1245@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
