@@ -77,7 +77,7 @@ Backend-focused full-stack engineer with an AI/ML research background. I build p
       <br /><br />
       <b>Contact</b><br />
       <a href="mailto:akibhasankp1245@gmail.com">akibhasankp1245@gmail.com</a><br />
-      <a href="https://chatwithakib.vercel.app">chatwithakib.vercel.app</a> · <a href="https://portfolio-akib.vercel.app">portfolio-akib.vercel.app</a>
+      <a href="https://chatwithakib.vercel.app">chatwithakib.vercel.app</a> · <a href="https://hippoakib.vercel.app">portfolio-akib.vercel.app</a>
       <br /><br />
       <b>Languages</b><br />
       English (Advanced)<br />
