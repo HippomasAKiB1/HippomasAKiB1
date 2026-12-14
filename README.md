@@ -97,12 +97,21 @@ Backend-focused full-stack engineer with an AI/ML research background. I build p
 <table align="center" border="0" cellpadding="10" width="85%">
   <tr>
     <td valign="top" width="55%">
+      <b>Research Intern</b><br />
+      <small>CCRI (International Center for AI and Cyber Security Research and Innovations), Asia University · Taichung, Taiwan · Remote</small>
+    </td>
+    <td valign="top" width="45%">
+      <code>Dec 2026 – Present</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <b>Research Intern · NLP / Vision / Multimodal AI</b><br />
       <small>ELITE Research Lab LLC · Remote</small>
     </td>
     <td valign="top" width="45%">
       <code>2026 – Present</code><br />
-      <small>Owns the full research cycle; 2 papers accepted, 3 under review</small>
+      <small>Owns the full research cycle; 3 papers accepted, 2 under review</small>
     </td>
   </tr>
   <tr>
@@ -378,7 +387,7 @@ Backend-focused full-stack engineer with an AI/ML research background. I build p
   <table border="0" cellpadding="8" width="100%">
     <tr>
       <td width="70%">
-        <b>Lightweight 1.34M-parameter CNN</b> with a controlled ablation of Batch Normalization, Dropout, and weight decay. Per-class threshold tuning reached 0.7722 macro-F1 and 0.8124 micro-F1. Research code for a paper under review.
+        <b>Controlled multi-seed study</b> (90 runs, 5 seeds) of lightweight multi-label remote sensing classification on MLRSNet and UCM-ML. Proposes SATS (support-aware threshold shrinkage), which beats per-class threshold tuning in 15 of 15 configurations; the 1.34M-parameter CNN reaches 90.40 macro-F1. Research code for an extended journal version in preparation.
         <br /><br />
         <code>Python · Jupyter · CNN · Multi-Label Classification</code>
       </td>
@@ -491,9 +500,9 @@ Backend-focused full-stack engineer with an AI/ML research background. I build p
   <tr>
     <td valign="top">
       <b>Efficient Multi-Label Remote Sensing Scene Classification: A Controlled Regularization Study on MLRSNet</b><br />
-      <small>ICCIT 2026</small>
+      <small>Extended journal version</small>
     </td>
-    <td valign="top"><code>Under Review</code></td>
+    <td valign="top"><code>In Preparation</code></td>
   </tr>
   <tr>
     <td valign="top">
@@ -505,16 +514,16 @@ Backend-focused full-stack engineer with an AI/ML research background. I build p
   <tr>
     <td valign="top">
       <b>Diagnosing Test-Time Adaptation Failures in Multi-Instance Learning for Breast Cancer Histopathology</b><br />
-      <small>ICCIT 2026</small>
+      <small>QPAIN 2027</small>
     </td>
-    <td valign="top"><code>Under Review</code></td>
+    <td valign="top"><code>Submitted</code></td>
   </tr>
   <tr>
     <td valign="top">
       <b>Fine-Tuning and Backbone Trade-offs in Multi-Class Skin Disease Classification: A Single-Run Study with a Leakage Audit</b><br />
       <small>ICREST27</small>
     </td>
-    <td valign="top"><code>Submitted</code></td>
+    <td valign="top"><code>Accepted</code></td>
   </tr>
   <tr>
     <td valign="top">
@@ -554,7 +563,7 @@ Backend-focused full-stack engineer with an AI/ML research background. I build p
   <tr>
     <td valign="top">
       <b>Do Hallucination Detectors Read the Context? Transfer, Adaptation, and Grounding in Bengali Retrieval-Augmented Generation</b><br />
-      <small>Undergraduate thesis · prototype: ProofBangla · journal version in preparation</small>
+      <small>Undergraduate thesis · prototype: ProofBangla · journal version under review at ACM TALLIP</small>
     </td>
     <td valign="top"><code>Defended</code></td>
   </tr>
